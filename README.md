@@ -1,21 +1,17 @@
-# 🎨 BG Remover Pro (v6.0.0)
+# 🎨 BG Remover (v7.1.0)
 
-[![Version](https://img.shields.io/badge/version-6.0.0-blue.svg?style=flat-square)](https://github.com/meeranrashith166-lang/BGRemover/releases/tag/v6.0.0)
-[![WinGet Package](https://img.shields.io/badge/WinGet-MeeranRashith.BGRemover-blue?style=flat-square&logo=windows)](https://winstall.app/apps/MeeranRashith.BGRemover)
-[![Chocolatey](https://img.shields.io/badge/Chocolatey-bg--remover-green?style=flat-square&logo=chocolatey)](https://community.chocolatey.org/packages/bg-remover)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-BG--Remover--Updates-yellow?style=flat-square&logo=huggingface)](https://huggingface.co/meeranrashith166/BG-Remover-Updates)
-[![Polar Pro](https://img.shields.io/badge/Polar-Pro%20Subscription-indigo?style=flat-square)](https://polar.sh/bg-remover)
-[![License](https://img.shields.io/badge/License-Freemium%20%2F%20Commercial%20EULA-purple.svg?style=flat-square)](EULA.txt)
+[![GitHub stars](https://img.shields.io/github/stars/meeranrashith166-lang/BGRemover.svg?style=flat-square&logo=github)](https://github.com/meeranrashith166-lang/BGRemover/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/meeranrashith166-lang/BGRemover.svg?style=flat-square&logo=github)](https://github.com/meeranrashith166-lang/BGRemover/network/members)
+[![GitHub license](https://img.shields.io/github/license/meeranrashith166-lang/BGRemover.svg?style=flat-square)](LICENSE.txt)
+[![WinGet Version](https://img.shields.io/winget/v/MeeranRashith.BGRemover?style=flat-square)](https://winstall.app/apps/MeeranRashith.BGRemover)
 
-**BG Remover Pro** is a high-performance desktop application for Windows that utilizes state-of-the-art local AI models to automatically remove backgrounds from images completely offline. 
+BG Remover is a lightweight, high-performance desktop application for Windows that utilizes state-of-the-art local AI models to automatically remove backgrounds from images completely offline. 
 
-Running **100% locally on your machine**, it ensures absolute data privacy—no photos, graphics, or personal data ever leave your computer.
+Running 100% locally on your machine, it ensures complete data privacy since no photos or user files are uploaded to remote servers.
 
 ---
 
-## 👑 Free Community Tier vs. Pro Subscription Tier
-
-BG Remover Version 6.0 introduces a modern **Freemium Commercial Architecture** powered by Polar with instant digital license key delivery.
+## 👑 BG Remover Pro vs Community Free
 
 | Feature | Community Free Tier | Pro Commercial Tier |
 | :--- | :---: | :---: |
@@ -23,84 +19,62 @@ BG Remover Version 6.0 introduces a modern **Freemium Commercial Architecture** 
 | **✦ BiRefNet General & Lite** (Ultra-High Resolution) | 🔒 Locked | ✅ Included |
 | **✦ InSPyReNet** (Extreme Edge Product Precision) | 🔒 Locked | ✅ Included |
 | **✦ ViTMatte** (Studio Alpha Matting for Hair & Glass) | 🔒 Locked | ✅ Included |
-| **Batch Remove Studio** (Bulk Simultaneous Processing) | 🔒 Locked | ✅ Unlimited |
+| **Batch Remove Studio** | 🔒 Locked | ✅ Unlimited |
 | **Photoshop PSD Multi-Layer Export** | 🔒 Locked | ✅ Included |
-| **100% Offline Local Processing** | ✅ Yes | ✅ Yes |
-| **Commercial Client Work Rights** | Personal use only | ✅ Full Commercial EULA |
+| **100% Offline Local Inference** | ✅ Yes | ✅ Yes |
+| **Commercial Client Work Rights** | Personal use | ✅ Full Commercial Use |
 
-### 🛒 Upgrade to Pro:
-Subscribe instantly on Polar for instant digital license key activation:
-* **Official Store:** [polar.sh/bg-remover](https://polar.sh/bg-remover)
-* **Direct Checkout Link:** [Instant Checkout](https://buy.polar.sh/polar_cl_am4ZRo0OAjVVUkUp139yrkW2drjAN8RHRldv724fIkq)
-* **Pricing:**
-  * **Monthly Plan:** $35 / ₹1,499 per month
-  * **Yearly Plan (Best Value - Save 87%):** $55 / ₹2,299 per year (~$4.58 / ₹191/mo)
+🛒 **Get BG Remover Pro:** [polar.sh/bg-remover](https://polar.sh/bg-remover)  
+💰 **Pricing (Inclusive of all applicable taxes / GST):**
+- **Pro Monthly:** **\$25 / month** *(International)* | **₹449 / month** *(India)*
+- **Pro Yearly:** **\$85 / year** *(International — Save 72%)* | **₹4,499 / year** *(India — Save 16%)*
+- **Community Free:** Unlimited baseline models + **2 free Pro AI model trials**
 
----
-
-## 📥 Download & Installation
-
-### 💻 Standalone Setup Installer (v6.0.0)
-Download the standalone offline installer (`BG_Remover_Setup.exe`):
-* **Direct CDN Download (Hugging Face):** [Download BG_Remover_Setup.exe (v6.0.0)](https://huggingface.co/meeranrashith166/BG-Remover-Updates/resolve/main/BG_Remover_Setup.exe)
-* **GitHub Release:** [BGRemover v6.0.0 Release](https://github.com/meeranrashith166-lang/BGRemover/releases/tag/v6.0.0)
-* **File Size:** ~134.7 MB
-* **SHA-256 Checksum:**
-  ```text
-  bd1168f36a5d879bd0ffe719e4d93f063d3afe74cc69feeccf84ca36ba257953
-  ```
+🔒 **What's New in v7.1.0:**
+- Enforced strict TLS certificate verification across all HTTPS downloads and Polar API calls (`certifi`)
+- Added SHA-256 integrity verification across all 12 AI models
+- Hardened save-path boundary validation (`os.path.commonpath`) including `ProgramFiles(x86)` & `ProgramData`
+- Removed `shell=True` from hardware ID lookup and global `urllib.request.install_opener`
+- Updated tax-inclusive Pro subscription pricing
 
 ---
 
-## 🌐 Official Platform Listings & Package Managers
+## 📥 Installation
 
-BG Remover is officially indexed and distributed across multiple verified registries and software directories:
+### 💻 1. Direct Installer (Recommended)
+You can download the standalone setup installer (`BG_Remover_Setup.exe`) from our distribution channels:
+* **Hugging Face Release:** [huggingface.co/meeranrashith166/BG-Remover-Updates](https://huggingface.co/meeranrashith166/BG-Remover-Updates)
+* **Featured On: [MajorGeeks](https://www.majorgeeks.com/files/details/bg_remover.html)**
+* **Direct Hosting: [SourceForge](https://sourceforge.net/projects/bg-remover/)**
+* **Releases: [GitHub Releases](https://github.com/meeranrashith166-lang/BGRemover/releases)**
 
-### 1. Microsoft WinGet (Official Windows Package Manager)
+### 📦 2. Package Managers
+
+#### **WinGet (Official Microsoft Registry — LIVE ✅)**
 ```powershell
 winget install MeeranRashith.BGRemover
 ```
-* **Listing Page:** [Winstall / WinGet Directory](https://winstall.app/apps/MeeranRashith.BGRemover)
 
-### 2. Chocolatey
-```powershell
-choco install bg-remover
-```
-* **Listing Page:** [Chocolatey Community Repository](https://community.chocolatey.org/packages/bg-remover)
-
-### 3. Scoop
+#### **Scoop**
 ```powershell
 scoop install https://raw.githubusercontent.com/meeranrashith166-lang/scoop-bucket/main/bucket/bg-remover.json
 ```
-* **Bucket Repository:** [meeranrashith166-lang/scoop-bucket](https://github.com/meeranrashith166-lang/scoop-bucket)
 
-### 4. Uptodown
-* **Official Store Page:** [BG Remover on Uptodown](https://bg-remover.en.uptodown.com/windows)
-* Verified Windows desktop software with automated sandbox security inspection.
-
-### 5. MajorGeeks
-* **Download Directory:** [BG Remover on MajorGeeks](https://www.majorgeeks.com/files/details/bg_remover.html)
-* Featured Windows graphics utility.
-
-### 6. Hugging Face Hub
-* **Model & Deployment Mirror:** [huggingface.co/meeranrashith166/BG-Remover-Updates](https://huggingface.co/meeranrashith166/BG-Remover-Updates)
-* High-speed global CloudFront CDN for standalone setup binaries and PyUpdater delta packages.
+#### **Chocolatey**
+```powershell
+choco install bg-remover --version=7.1.0
+```
 
 ---
 
-## 🛠️ System Requirements
+## 🛠️ Requirements
 
-* **Operating System:** Windows 10 (1809+) or Windows 11 (64-bit)
-* **Memory:** 4GB RAM minimum (8GB recommended for studio matting models)
-* **Disk Space:** 500 MB free space
-* **Hardware Acceleration:** Runs out-of-the-box on CPU. Automatically leverages DirectML / GPU when available.
+- **Operating System**: Windows 10 or Windows 11 (64-bit)
+- **Memory**: 4GB RAM minimum (8GB recommended for high-resolution models)
+- **Hardware Acceleration**: Runs on CPU by default. Automatically accelerates with DirectML/CUDA compatible hardware.
 
 ---
 
 ## 📄 License & Terms
 
-* Governed by the **[Commercial End User License Agreement (EULA.txt)](EULA.txt)**.
-* Baseline open-source AI models and dependencies are credited in **[LICENSE.txt](LICENSE.txt)**.
-
-**Developer / Publisher:** Meeran Rashith  
-**Contact / Support:** [meeranrashith166@gmail.com](mailto:meeranrashith166@gmail.com)
+Commercial software governed by the [EULA.txt](EULA.txt). Third-party open-source components and model licenses are credited in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
