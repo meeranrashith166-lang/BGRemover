@@ -1,80 +1,82 @@
-# 🎨 BG Remover (v7.1.0)
+# 🎨 BackG Remover (v7.1.0)
 
-[![GitHub stars](https://img.shields.io/github/stars/meeranrashith166-lang/BGRemover.svg?style=flat-square&logo=github)](https://github.com/meeranrashith166-lang/BGRemover/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/meeranrashith166-lang/BGRemover.svg?style=flat-square&logo=github)](https://github.com/meeranrashith166-lang/BGRemover/network/members)
-[![GitHub license](https://img.shields.io/github/license/meeranrashith166-lang/BGRemover.svg?style=flat-square)](LICENSE.txt)
+[![Official Website](https://img.shields.io/badge/Official_Website-backg--remover-10b981?style=flat-square)](https://backg-remover.meeranrashith166.workers.dev/)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-9PN25CK6MVXZ-0078D4?style=flat-square&logo=windows)](https://apps.microsoft.com/detail/9PN25CK6MVXZ)
 [![WinGet Version](https://img.shields.io/winget/v/MeeranRashith.BGRemover?style=flat-square)](https://winstall.app/apps/MeeranRashith.BGRemover)
 
-BG Remover is a lightweight, high-performance desktop application for Windows that utilizes state-of-the-art local AI models to automatically remove backgrounds from images completely offline. 
+**BackG Remover** is a lightweight, high-performance desktop application for Windows 10 & 11 (64-bit) that uses local AI models to remove image backgrounds **100% offline** — zero cloud uploads, complete privacy, and full original resolution.
 
-Running 100% locally on your machine, it ensures complete data privacy since no photos or user files are uploaded to remote servers.
+🌐 **Official Website:** [https://backg-remover.meeranrashith166.workers.dev/](https://backg-remover.meeranrashith166.workers.dev/)  
+📘 **Releases / Changelog:** [Releases](https://backg-remover.meeranrashith166.workers.dev/releases) &bull; **Support:** [Help Center](https://backg-remover.meeranrashith166.workers.dev/support) &bull; **Privacy:** [Privacy Policy](https://backg-remover.meeranrashith166.workers.dev/privacy) &bull; **EULA:** [Terms](https://backg-remover.meeranrashith166.workers.dev/terms)
 
 ---
 
-## 👑 BG Remover Pro vs Community Free
+## 👑 BackG Remover Pro vs Community Free
 
 | Feature | Community Free Tier | Pro Commercial Tier |
 | :--- | :---: | :---: |
 | **Baseline AI Models** (U²Net, MODNet, IS-Net, BASNet) | ✅ Included | ✅ Included |
-| **✦ BiRefNet General & Lite** (Ultra-High Resolution) | 🔒 Locked | ✅ Included |
-| **✦ InSPyReNet** (Extreme Edge Product Precision) | 🔒 Locked | ✅ Included |
-| **✦ ViTMatte** (Studio Alpha Matting for Hair & Glass) | 🔒 Locked | ✅ Included |
+| **BiRefNet General & Lite** (Ultra-High Resolution) | 2 Free Trials | ✅ Included |
+| **InSPyReNet** (Extreme Edge Product Precision) | 2 Free Trials | ✅ Included |
+| **ViTMatte** (Studio Alpha Matting for Hair & Glass) | 2 Free Trials | ✅ Included |
 | **Batch Remove Studio** | 🔒 Locked | ✅ Unlimited |
 | **Photoshop PSD Multi-Layer Export** | 🔒 Locked | ✅ Included |
 | **100% Offline Local Inference** | ✅ Yes | ✅ Yes |
-| **Commercial Client Work Rights** | Personal use | ✅ Full Commercial Use |
+| **Commercial Client Work Rights** | Personal use | ✅ Full Commercial Use (2 PCs) |
 
-🛒 **Get BG Remover Pro:** [polar.sh/bg-remover](https://polar.sh/bg-remover)  
+🛒 **Get BackG Remover Pro:** [polar.sh/bg-remover](https://polar.sh/bg-remover)  
 💰 **Pricing (Inclusive of all applicable taxes / GST):**
 - **Pro Monthly:** **\$25 / month** *(International)* | **₹449 / month** *(India)*
 - **Pro Yearly:** **\$85 / year** *(International — Save 72%)* | **₹4,499 / year** *(India — Save 16%)*
 - **Community Free:** Unlimited baseline models + **2 free Pro AI model trials**
 
-🔒 **What's New in v7.1.0:**
-- Enforced strict TLS certificate verification across all HTTPS downloads and Polar API calls (`certifi`)
-- Added SHA-256 integrity verification across all 12 AI models
-- Hardened save-path boundary validation (`os.path.commonpath`) including `ProgramFiles(x86)` & `ProgramData`
-- Removed `shell=True` from hardware ID lookup and global `urllib.request.install_opener`
-- Updated tax-inclusive Pro subscription pricing
-
 ---
 
 ## 📥 Installation
 
-### 💻 1. Direct Installer (Recommended)
-You can download the standalone setup installer (`BG_Remover_Setup.exe`) from our distribution channels:
-* **Hugging Face Release:** [huggingface.co/meeranrashith166/BG-Remover-Updates](https://huggingface.co/meeranrashith166/BG-Remover-Updates)
-* **Featured On: [MajorGeeks](https://www.majorgeeks.com/files/details/bg_remover.html)**
-* **Direct Hosting: [SourceForge](https://sourceforge.net/projects/bg-remover/)**
-* **Releases: [GitHub Releases](https://github.com/meeranrashith166-lang/BGRemover/releases)**
+### 💻 1. Official Downloads & Listings
+* **Official Website:** [backg-remover.meeranrashith166.workers.dev](https://backg-remover.meeranrashith166.workers.dev/)
+* **Microsoft Store:** [apps.microsoft.com/detail/9PN25CK6MVXZ](https://apps.microsoft.com/detail/9PN25CK6MVXZ)
+* **Direct Setup (`v7.1.0`):** [Download BG_Remover_Setup.exe](https://backg-remover.meeranrashith166.workers.dev/download/v7.1.0/BG_Remover_Setup.exe) *(128.6 MB, SHA-256: `6a7cd79e153549fc8d39867ac33863ccb6f80d7d7db9127d6dd843c552f265ff`)*
+* **MajorGeeks:** [majorgeeks.com/files/details/bg_remover.html](https://www.majorgeeks.com/files/details/bg_remover.html)
+* **SourceForge:** [sourceforge.net/projects/bg-remover](https://sourceforge.net/projects/bg-remover/)
 
 ### 📦 2. Package Managers
 
-#### **WinGet (Official Microsoft Registry — LIVE ✅)**
+#### **WinGet (Microsoft)**
 ```powershell
 winget install MeeranRashith.BGRemover
 ```
 
-#### **Scoop**
-```powershell
-scoop install https://raw.githubusercontent.com/meeranrashith166-lang/scoop-bucket/main/bucket/bg-remover.json
-```
-
 #### **Chocolatey**
 ```powershell
-choco install bg-remover --version=7.1.0
+choco install bg-remover
+```
+
+#### **Scoop**
+```powershell
+scoop install https://backg-remover.meeranrashith166.workers.dev/scoop/bg-remover.json
 ```
 
 ---
 
-## 🛠️ Requirements
-
-- **Operating System**: Windows 10 or Windows 11 (64-bit)
-- **Memory**: 4GB RAM minimum (8GB recommended for high-resolution models)
-- **Hardware Acceleration**: Runs on CPU by default. Automatically accelerates with DirectML/CUDA compatible hardware.
+## 🔒 What's New in v7.1.0
+- Enforced strict TLS certificate verification (`certifi`) across all HTTPS downloads and Polar API calls
+- Added verified SHA-256 integrity checks for all 12 AI models
+- Hardened save-path boundary checks (`os.path.commonpath`) including `ProgramFiles(x86)` & `ProgramData`
+- Removed `shell=True` from hardware ID detection and pinned Polar API version to `2026-10`
+- Updated tax-inclusive Pro subscription pricing
 
 ---
 
-## 📄 License & Terms
+## 🛠️ System Requirements
+- **OS:** Windows 10 or Windows 11 (64-bit)
+- **Memory:** 4 GB RAM minimum (8 GB recommended)
+- **Acceleration:** CPU by default; DirectML GPU supported automatically
 
-Commercial software governed by the [EULA.txt](EULA.txt). Third-party open-source components and model licenses are credited in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
+---
+
+## 📄 License & Support
+Commercial software governed by the [End User License Agreement (EULA)](https://backg-remover.meeranrashith166.workers.dev/terms). Third-party open-source attributions are available at [Open-Source Licenses](https://backg-remover.meeranrashith166.workers.dev/licenses) and in `THIRD_PARTY_LICENSES.txt`.
+
+Support: [backg-remover.meeranrashith166.workers.dev/support](https://backg-remover.meeranrashith166.workers.dev/support) &bull; `meeranrashith166@gmail.com`
