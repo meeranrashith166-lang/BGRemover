@@ -1,4 +1,4 @@
-# 🎨 BackG Remover (v7.1.0)
+# 🎨 BackG Remover (v7.2.0)
 
 [![Official Website](https://img.shields.io/badge/Official_Website-backg--remover-10b981?style=flat-square)](https://backg-remover.meeranrashith166.workers.dev/)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-9PN25CK6MVXZ-0078D4?style=flat-square&logo=windows)](https://apps.microsoft.com/detail/9PN25CK6MVXZ)
@@ -37,9 +37,8 @@
 ### 💻 1. Official Downloads & Listings
 * **Official Website:** [backg-remover.meeranrashith166.workers.dev](https://backg-remover.meeranrashith166.workers.dev/)
 * **Microsoft Store:** [apps.microsoft.com/detail/9PN25CK6MVXZ](https://apps.microsoft.com/detail/9PN25CK6MVXZ)
-* **Direct Setup (`v7.1.0`):** [Download BG_Remover_Setup.exe](https://backg-remover.meeranrashith166.workers.dev/download/v7.1.0/BG_Remover_Setup.exe) *(128.6 MB, SHA-256: `6a7cd79e153549fc8d39867ac33863ccb6f80d7d7db9127d6dd843c552f265ff`)*
+* **Direct Setup (`v7.2.0`):** [Download BG_Remover_Setup.exe](https://backg-remover.meeranrashith166.workers.dev/download/v7.2.0/BG_Remover_Setup.exe) *(128.6 MB, SHA-256: `e7b2babc520aecc0945673f882dfb6777b98639003ed89ee02608cb56dbb38b9`)*
 * **MajorGeeks:** [majorgeeks.com/files/details/bg_remover.html](https://www.majorgeeks.com/files/details/bg_remover.html)
-* **SourceForge:** [sourceforge.net/projects/bg-remover](https://sourceforge.net/projects/bg-remover/)
 
 ### 📦 2. Package Managers
 
@@ -60,7 +59,12 @@ scoop install https://backg-remover.meeranrashith166.workers.dev/scoop/bg-remove
 
 ---
 
-## 🔒 What's New in v7.1.0
+## ✨ What's New in v7.2.0
+- Updated **About** dialog with a direct **Official Website** card, clickable link, and pill-rounded **Visit Website** button
+- Upgraded all About dialog cards to smooth curved corners (`20px`) and matching pill buttons (`16px`) for Light & Dark themes
+- Updated About branding to **BackG Remover** and copyright notice to **© 2027 All Rights Reserved**
+
+## 🔒 Included from v7.1.0
 - Enforced strict TLS certificate verification (`certifi`) across all HTTPS downloads and Polar API calls
 - Added verified SHA-256 integrity checks for all 12 AI models
 - Hardened save-path boundary checks (`os.path.commonpath`) including `ProgramFiles(x86)` & `ProgramData`
